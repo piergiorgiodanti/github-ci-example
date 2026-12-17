@@ -27,6 +27,7 @@ jobs:
           mvn -f com.example.ci-example/pom.xml
           clean verify
           surefire-report:report-only
+        if: ${{ always() }}
       - name: Archive JUnit Report
         uses: actions/upload-artifact@v4
         if: ${{ always() }}
