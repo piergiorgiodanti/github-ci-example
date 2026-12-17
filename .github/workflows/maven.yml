@@ -14,6 +14,7 @@ jobs:
         include:
           - java: 17
             additional-maven-args: "-Pjacoco"
+            additional-maven-args: "-Pjacoco coveralls:report"
           - java: 21
 
     steps:
@@ -33,6 +34,8 @@ jobs:
         run: >
           mvn -f com.example.ci-example/pom.xml
           clean verify ${{ matrix.additional-maven-args }}
+        env:
+          COVERALSS_REPO_TOKEN: ${{secrets.COVERALLS_TOKEN}}
       - name: Generate JUnit Report
         run: >
           mvn -f com.example.ci-example/pom.xml
