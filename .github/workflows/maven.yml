@@ -28,9 +28,9 @@ jobs:
           clean verify
           surefire-report:report-only
         if: ${{ always() }}
-		- name: Archive JUnit Report
-		uses: actions/upload-artifact@v7
-		if: ${{ always() }}
-		with:
-		  name: surefire-report
-		  path: '**/target/reports'
+        - name: Archive JUnit Report
+        uses: actions/upload-artifact@v7
+        if: ${{ always() }}
+        with:
+          name: surefire-report
+          path: '**/target/reports'
