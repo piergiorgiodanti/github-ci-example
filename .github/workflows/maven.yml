@@ -34,7 +34,7 @@ jobs:
           mvn -f com.example.ci-example/pom.xml
           clean verify ${{ matrix.additional-maven-args }}
         env:
-          COVERALSS_REPO_TOKEN: ${{secrets.COVERALLS_TOKEN}}
+          COVERALLS_REPO_TOKEN: ${{secrets.COVERALLS_TOKEN}}
       - name: Generate JUnit Report
         run: >
           mvn -f com.example.ci-example/pom.xml
