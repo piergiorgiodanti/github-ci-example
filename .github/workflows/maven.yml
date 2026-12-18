@@ -12,7 +12,6 @@ jobs:
       workdir: com.example.ci-example
       COVERALLS_REPO_TOKEN: ${{ secrets.COVERALLS_TOKEN }}
     strategy:
-      # test against several Java versions:
       matrix:
         java: [17, 21]
 
