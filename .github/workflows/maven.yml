@@ -48,3 +48,9 @@ jobs:
         with:
           name: surefire-report-jdk-${{ matrix.java }}
           path: '**/target/reports'
+      - name: Archive PIT Report
+        uses: actions/upload-artifact@v7
+        if: ${{ always() }}
+        with:
+          name: pit-report-jdk-${{ matrix.java }}
+            path: '**/target/pit-reports'
