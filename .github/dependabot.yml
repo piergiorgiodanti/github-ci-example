@@ -1,7 +1,7 @@
-version 2
+version: 2
 updates:
-  - package-ecosysstem: "maven"
-    direcotry: "/com.example.ci-exampe"
+  - package-ecosystem: "maven"
+    directory: "/com.example.ci-example"
     schedule:
       interval: "daily"
   - package-ecosystem: "github-actions"
