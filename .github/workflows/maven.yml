@@ -14,7 +14,7 @@ jobs:
     strategy:
       # test against several Java versions:
       matrix:
-        java: [4, 5]
+        java: [17, 21]
 
     steps:
       - uses: actions/checkout@v6
